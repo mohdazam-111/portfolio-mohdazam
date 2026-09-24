@@ -82,23 +82,8 @@ const ContactPage = () => {
 
   return (
     <>
-      {/* <Helmet>
-        <title>Contact | Mohd Umar - MERN Stack Developer</title>
-        <meta
-          name="description"
-          content="Get in touch with Mohd Umar. Send your queries or project requests directly via the contact form."
-        />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://umarportfolio-frontend.vercel.app/contact" />
-        <meta property="og:title" content="Contact Mohd Umar" />
-        <meta
-          property="og:description"
-          content="Reach out to Mohd Umar via email or phone. Available for freelance MERN Stack development work."
-        />
-        <meta property="og:type" content="website" />
-      </Helmet> */}
+      
 
-      {/* Manual CSS animations — no framer-motion dependency on this page */}
       <style>{`
         @keyframes fadeSlideUp {
           from { opacity: 0; transform: translateY(20px); }

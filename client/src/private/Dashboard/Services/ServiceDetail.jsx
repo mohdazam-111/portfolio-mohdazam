@@ -44,10 +44,10 @@ const ServiceDetail = () => {
   return (
     <>
       <Helmet>
-        <title>{`${service?.title || "Service Detail"} | Mohd Umar`}</title>
+        <title>{`${service?.title || "Service Detail"} | Mohd Azam`}</title>
         <meta
           name="description"
-          content={service?.description?.substring(0, 150) || "Service details by Mohd Umar"}
+          content={service?.description?.substring(0, 150) || "Service details by Mohd Azam"}
         />
       </Helmet>
 

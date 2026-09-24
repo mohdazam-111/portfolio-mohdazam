@@ -49,42 +49,7 @@ const ProjectPage = () => {
 
   return (
     <>
-      {/* <Helmet>
-        <title>Projects | Mohd Umar - MERN Stack Developer</title>
-        <meta
-          name="description"
-          content="Explore full-stack projects developed by Mohd Umar using React, Node.js, MongoDB, and Express. View live demos and GitHub code."
-        />
-        <meta name="robots" content="index, follow" />
-        <html lang="en" />
-
-        {projects?.length > 0 && (
-          <script type="application/ld+json">
-            {JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "CollectionPage",
-              name: "Projects - Mohd Umar",
-              about: "MERN Stack Projects",
-              author: {
-                "@type": "Person",
-                name: "Mohd Umar",
-                url: "https://umarportfolio-frontend.vercel.app",
-              },
-              mainEntity: {
-                "@type": "ItemList",
-                itemListElement: projects.map((proj, index) => ({
-                  "@type": "CreativeWork",
-                  position: index + 1,
-                  name: proj.title,
-                  url:
-                    proj.liveDemo ||
-                    "https://umarportfolio-frontend.vercel.app/projects",
-                })),
-              },
-            })}
-          </script>
-        )}
-      </Helmet> */}
+      
 
       <Container>
         <main className="w-full">

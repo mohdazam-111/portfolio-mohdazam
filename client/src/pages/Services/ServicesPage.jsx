@@ -36,15 +36,7 @@ const ServicesPage = () => {
 
   return (
     <>
-      {/* <Helmet>
-        <title>Services | Mohd Umar - MERN Stack Developer</title>
-        <meta
-          name="description"
-          content="Explore the professional web development services offered by Mohd Umar, including full-stack development, API integration, and responsive design."
-        />
-        <meta name="robots" content="index, follow" />
-        <html lang="en" />
-      </Helmet> */}
+     
 
       <Container>
         <main className="w-full">

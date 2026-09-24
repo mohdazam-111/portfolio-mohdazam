@@ -29,7 +29,7 @@ const ProfileDetail = () => {
   const {
     avatar,
     socialLinks,
-    name: fullName = "Mohd Umar",
+    name: fullName = "Mohd Azam",
     _id: profileId,
   } = profile || {};
 

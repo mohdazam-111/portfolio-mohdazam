@@ -98,28 +98,7 @@ const SkillPage = () => {
 
   return (
     <>
-      {/* <Helmet>
-        <title>Skills | Mohd Umar - MERN Stack Developer</title>
-        <meta
-          name="description"
-          content="Explore the skills and technologies Mohd Umar has mastered including React, Node.js, MongoDB, Express, and more."
-        />
-        <meta name="robots" content="index, follow" />
-        <html lang="en" />
-
-        {skillNames.length > 0 && (
-          <script type="application/ld+json">
-            {JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Person",
-              name: "Mohd Umar",
-              jobTitle: "MERN Stack Developer",
-              url: "https://umarportfolio-frontend.vercel.app",
-              knowsAbout: skillNames,
-            })}
-          </script>
-        )}
-      </Helmet> */}
+     
 
       <Container>
         <main className="w-full">

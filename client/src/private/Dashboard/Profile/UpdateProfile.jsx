@@ -136,7 +136,7 @@ const UpdateProfile = () => {
             label="Full_Name"
             type="text"
             name="name"
-            placeholder="Mohd Umar"
+            placeholder="Mohd Azam"
             value={formData.name}
             onChange={handleChange}
             required
@@ -165,7 +165,7 @@ const UpdateProfile = () => {
             label="Github"
             type="url"
             name="github"
-            placeholder="https://github.com/mohdumar-mern"
+            placeholder="https://github.com/mohdazam-111"
             value={formData.github}
             onChange={handleChange}
             icon={Github}

@@ -61,15 +61,7 @@ const LoginPage = () => {
 
   return (
     <>
-      {/* <Helmet>
-        <title>Login | Mohd Umar - Admin Access</title>
-        <meta
-          name="description"
-          content="Login to access the admin dashboard of Mohd Umar's MERN stack application."
-        />
-        <meta name="robots" content="noindex, nofollow" />
-        <link rel="canonical" href="https://umarportfolio-frontend.vercel.app/login" />
-      </Helmet> */}
+     
 
       <Container>
         <section className="min-h-[80vh] w-full max-w-md mx-auto flex items-center justify-center font-mono">

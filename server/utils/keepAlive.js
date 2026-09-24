@@ -1,6 +1,6 @@
 import fetch from "node-fetch"; // install if needed: npm install node-fetch
 
-const SELF_URL = "https://umar-mern-api.onrender.com"; // apne render URL ka use karo
+const SELF_URL = ""; // apne render URL ka use karo
 
 export const keepAlive = async () => {
   setInterval(

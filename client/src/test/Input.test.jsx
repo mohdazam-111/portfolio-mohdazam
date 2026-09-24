@@ -18,7 +18,7 @@ describe('Input Component Tests', () => {
     const handleChange = vi.fn()
     render(<Input label="Name" name="name" placeholder="Enter name" onChange={handleChange} />)
     fireEvent.change(screen.getByPlaceholderText('Enter name'), {
-      target: { value: 'Umar' }
+      target: { value: 'Azam' }
     })
     expect(handleChange).toHaveBeenCalled()
   })

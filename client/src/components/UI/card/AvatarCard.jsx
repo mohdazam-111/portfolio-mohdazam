@@ -13,7 +13,7 @@ const AvatarCard = ({ size = "w-64 h-64", priority = false }) => {
         <div className="relative overflow-hidden rounded-full border-2 border-cyan-500/40 shadow-[0_0_30px_rgba(34,211,238,0.25)] w-full h-full">
           <img
             src={avatar}
-            alt="Mohd Umar - MERN Stack Developer"
+            alt="Mohd Azam - MERN Stack Developer"
             loading={priority ? "eager" : "lazy"}
             decoding="async"
             fetchPriority={priority ? "high" : "auto"}

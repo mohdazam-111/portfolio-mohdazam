@@ -93,7 +93,7 @@ const Home = () => {
                 <Link
                   to="/contact-us"
                   className="px-6 py-3 border border-cyan-500/40 text-cyan-400 uppercase tracking-widest text-sm font-bold hover:bg-cyan-400 hover:text-black transition-colors duration-300"
-                  aria-label="Contact Mohd Umar"
+                  aria-label="Contact Mohd Azam"
                 >
                   Contact_Me
                 </Link>
