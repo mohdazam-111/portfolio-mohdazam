@@ -9,8 +9,8 @@ const AboutPage = lazy(() => import("./pages/AboutPage/AboutPage"));
 const ProjectPage = lazy(() => import("./pages/projects/ProjectPage"));
 const SkillPage = lazy(() => import("./pages/Skills/SkillPage"));
 const ServicesPage = lazy(() => import("./pages/Services/ServicesPage"));
-const BlogPage = lazy(() => import("./pages/Blog/BlogPage"));
-const BlogDetail = lazy(() => import("./pages/Blog/BlogDetail"));
+// const BlogPage = lazy(() => import("./pages/Blog/BlogPage"));
+// const BlogDetail = lazy(() => import("./pages/Blog/BlogDetail"));
 const ContactPage = lazy(() => import("./pages/Contact/ContatPage"));
 const LoginPage = lazy(() => import("./pages/Login/LoginPage"));
 
@@ -85,8 +85,8 @@ const App = () => (
           <Route path="/projects" element={<ProjectPage />} />
           <Route path="/skills" element={<SkillPage />} />
           <Route path="/services" element={<ServicesPage />} />
-          <Route path="/blog" element={<BlogPage />} />
-          <Route path="/blog/:slug" element={<BlogDetail />} />
+          {/* <Route path="/blog" element={<BlogPage />} /> */}
+          {/* <Route path="/blog/:slug" element={<BlogDetail />} /> */}
           <Route path="/contact-us" element={<ContactPage />} />
           <Route path="/login" element={<LoginPage />} />
 
